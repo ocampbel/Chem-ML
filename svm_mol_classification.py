@@ -214,7 +214,8 @@ print('''Main takeaways and next steps:
        (2) A more realistic model will include a larger compound library.
            More features will likely be helpful, but even the 6 already
            included will remain fine, as long as there are more row entries
-           that aid the model in tacking edge cases and less distinct molecules
+           that aid the model in tackling edge cases and less structurally
+           distinct molecules
        (3) A good rule of thumb: you want at least 10 to 20 samples per feature 
-           for an SVM to generalise reliably. Keep this in mind while implementing
+           for an SVM to generalize reliably. Keep this in mind while implementing
            improvements.''')
